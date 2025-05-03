@@ -44,7 +44,7 @@
 - TRAINING
 - AWARD
 
-### Saloon extends BaseEntity
+### Studio extends BaseEntity
 - List<User> owners
 - List<User> employees
 - String description
@@ -52,7 +52,7 @@
 - WorkingHours
 - List<Phone>
 - List<ServiceType>
-- SaloonRating (default 0)
+- StudioRating (default 0)
 - boolean isDeleted (softDelete) (default false)
 - String languagesSupport
 
@@ -62,7 +62,7 @@
 - String number
 
 ### Appointment extends BaseEntity
-- Saloon
+- Studio
 - User client (not null)
 - User barber (not null)
 - LocalDateTime startDateTime
@@ -77,8 +77,8 @@
 - String description
 ##### Users can rate once up to 48 hours after appointment
 
-### SaloonRating extends BaseEntity
-- Saloon(ManyToOne) (not null)
+### StudioRating extends BaseEntity
+- Studio(ManyToOne) (not null)
 - User(ManyToOne) (not null)
 - Rating(1-5) (not null)
 - String comment
@@ -98,5 +98,5 @@
 
 ### PictureType
 - USER_PROFILE_PICTURE
-- SALOON_PROFILE_PICTURE
+- STUDIO_PROFILE_PICTURE
 - GALERY_PICTURE
