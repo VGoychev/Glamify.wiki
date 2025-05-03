@@ -8,7 +8,7 @@ GET /api/studios
 ***
 
 ### Get studio information
-GET /api/studio/{studioId}
+GET /api/studios/{studioId}
 
 
 ## Appointment
