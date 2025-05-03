@@ -1,96 +1,102 @@
-User
-UUID
-Username
-Password
-Email
-First name
-Last name
-Phone
-UserType userType
-LocalDateTime registerDateTime
-LocalDateTime lastLoginDateTime
-isDeleted softDelete
-SocialMedia
-List<Achievements>
-LanguagesSupport
+### BaseEntity
+- UUID
 
-UserType
-USER
-BUSINESS_OWNER
-BARBER
+### User extends BaseEntity
+- String username (not null, unique, min 6, max 30)
+- String password (not null, min 8, max 30)
+- String email (not null, unique)
+- String firstName (min 2, max 30)
+- String lastName (min 2, max 30)
+- Phone
+- List<UserType> userType
+- LocalDateTime registerDateTime
+- LocalDateTime lastLoginDateTime
+- SocialMedia (OneToOne)
+- List<Achievements>
+- LanguagesSupport
+- boolean isActive (default false)
+- boolean isDeleted (softDelete) (default false)
 
-SocialMedia
-UUID
-String facebookUrl
-String instagramUrl
-String tiktokUrl
-List<String> otherUrls
+### Phone extends BaseEntity
+- String code
+- String phone
 
-Achievements
-UUID
-AchievementType
-String issuedBy
-Date
-Description
-LocalDateTime creationDateTime
+### UserType
+- USER
+- BUSINESS_OWNER
+- BARBER
 
-AchievementType
-CERTIFICATION
-TRAINING
-AWARD
+### SocialMedia extends BaseEntity
+- String facebookUrl
+- String instagramUrl
+- String tiktokUrl
+- String otherUrls
 
-Saloon
-UUID
-List<User> owners
-List<User> employees
-Description
-Location
-WorkingHours
-List<ContactPhones>
-List<ServiceType>
-SaloonRating
-isDeleted softDelete
-LanguagesSupport
+### Achievements extends BaseEntity
+- AchievementType
+- String issuedBy (not null)
+- Date (not null)
+- Description
+- LocalDateTime creationDateTime
 
-Event
-UUID
-Saloon
-User client
-User barber
-LocalDateTime startDateTime
-LocalDateTime endDateTime
-Notes
-ServiceType
-LocalDateTime creationDateTime
+### AchievementType
+- CERTIFICATION
+- TRAINING
+- AWARD
 
-ServiceType
-UUID
-Price
-Name
-Description
+### Saloon extends BaseEntity
+- List<User> owners
+- List<User> employees
+- String description
+- Address Location
+- WorkingHours
+- List<Phone>
+- List<ServiceType>
+- SaloonRating (default 0)
+- boolean isDeleted (softDelete) (default false)
+- String languagesSupport
 
- Users can rate once up to 48 hours after appointment
-SaloonRating
-UUID
-Saloon(ManyToOne)
-User(ManyToOne)
-Rating(1-5)
+### Address extends BaseEntity
+- String city
+- String street
+- String number
 
- Users can rate once up to 48 hours after appointment
-BarberRating(only for users with userType == BARBER)
-UUID
-User(ManyToOne)
-User(ManyToOne)
-Rating(1-5)
+### Appointment extends BaseEntity
+- Saloon
+- User client (not null)
+- User barber (not null)
+- LocalDateTime startDateTime
+- LocalDateTime endDateTime
+- Notes
+- ServiceType (not null)
+- LocalDateTime creationDateTime
 
-Pictures
-UUID
-PictureType
-PictureURL(Google docs, Cloudinary, etc)
-User uploader
-LocalDateTime uploadedDateTime
+### ServiceType extends BaseEntity
+- BigDecimal price (not null)
+- String name (not null)
+- String description
+##### Users can rate once up to 48 hours after appointment
 
-PictureType
-USER_PROFILE_PICTURE
-SALOON_PROFILE_PICTURE
-GALERY_PICTURE
+### SaloonRating extends BaseEntity
+- Saloon(ManyToOne) (not null)
+- User(ManyToOne) (not null)
+- Rating(1-5) (not null)
+- String comment
+##### Users can rate once up to 48 hours after appointment
+
+### BarberRating(only for users with userType == BARBER) extends BaseEntity
+- User(ManyToOne) (not null)
+- User(ManyToOne) (not null)
+- int rating(1-5) (not null)
+- String comment
+
+### Pictures extends BaseEntity
+- PictureType (not null)
+- String pictureURL(Google docs, Cloudinary, etc) (not null)
+- User uploader (not null)
+- LocalDateTime uploadedDateTime
+
+### PictureType
+- USER_PROFILE_PICTURE
+- SALOON_PROFILE_PICTURE
+- GALERY_PICTURE
