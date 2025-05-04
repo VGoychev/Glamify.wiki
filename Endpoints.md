@@ -14,7 +14,7 @@
   "password": "string",
   "firstName": "string",
   "lastName": "string",
-  "phone": "string" // +35900112233445 example phone?
+  "phone": "string"
 }
 ```
 
