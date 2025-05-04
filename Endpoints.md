@@ -313,3 +313,48 @@
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
 | 400 | Invalid input | You're dumb |
+
+## Ratings & Reviews
+### Rate a Provider
+**POST** /api/ratings/providers
+#### Description:
+
+Allows a user to **submit a rating and comment for a provider(barber/nails artist/etc.)** they had an appointment with.
+
+- Only users who had an appointment with the provider **within the last 48 hours** can submit a rating.
+
+#### Headers:
+
+| Name | Type | Required | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| Content-Type | string | Yes | application/json |
+| Authorization | string | Yes | token for authentication (JWS) |
+
+#### Body parameters
+```json
+{
+  "provider_id": "string",
+  "rating": int,
+  "comment": "string"
+}
+```
+
+#### 201 Created
+```json
+{
+  "provider_id": "string",
+  "user_id": "string",
+  "rating": int,
+  "comment": "string",
+  "creation_date_time": "2025-05-04T16:00:00Z"
+}
+
+#### Possible errors:
+
+| Code | Message | Description |
+| ------------- | ------------- | ------------- |
+| 400 | Invalid input | You're dumb |
+| 403 | Rating window expired | Appointment is older than 48 hours |
+| 409 | Already rated | User already rated this provider |
+| 404 | Provider not found | provider_id does not exist |
+| 401 | Unauthorized| Token is missing or invalid |
