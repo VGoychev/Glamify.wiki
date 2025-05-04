@@ -359,6 +359,7 @@ Allows a user to **submit a rating and comment for a provider(barber/nails artis
 | 409 | Already rated | User already rated this provider |
 | 404 | Provider not found | provider_id does not exist |
 | 401 | Unauthorized| Token is missing or invalid |
+***
 
 ### Rate a Studio
 **POST** /api/ratings/studios
@@ -404,3 +405,48 @@ Allows a user to **submit a rating and comment** for a studio they've visited.
 | 409 | Already rated | User already rated this studio |
 | 404 | Studio not found | studio_id does not exist |
 | 401 | Unauthorized| Token is missing or invalid |
+***
+
+### Get all ratings for a provider
+**GET** /api/ratings/providers/{provider_id}
+
+Retrieve all ratings and comments left for a specific provider(barber/nail artist/etc.).
+
+#### Headers:
+
+| Name | Type | Required | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| Content-Type | string | Yes | application/json |
+| Authorization | string | No | token for authentication (JWS) |
+
+#### Path parameters
+
+| Name | Type | Required | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| provider_id | string | Yes | id of the provider profile |
+
+#### 200 OK
+```json
+[
+  {
+    "user_id": "string",
+    "rating": 5,
+    "comment": "string",
+    "creation_date_time": "2025-05-04T12:00:00Z"
+  },
+  {
+    "user_id": "string",
+    "rating": 4,
+    "comment": "string",
+    "creation_date_time": "2025-05-03T17:30:00Z"
+  }
+]
+```
+
+#### Possible errors:
+
+| Code | Message | Description |
+| ------------- | ------------- | ------------- |
+| 400 | Invalid input | You're dumb |
+| 404 | Provider not found | No provider exists with the given ID |
+***
