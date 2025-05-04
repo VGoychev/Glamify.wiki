@@ -359,3 +359,48 @@ Allows a user to **submit a rating and comment for a provider(barber/nails artis
 | 409 | Already rated | User already rated this provider |
 | 404 | Provider not found | provider_id does not exist |
 | 401 | Unauthorized| Token is missing or invalid |
+
+### Rate a Studio
+**POST** /api/ratings/studios
+#### Description:
+
+Allows a user to **submit a rating and comment** for a studio they've visited.
+
+- The user must have had an appointment at the studio **within the last 48 hours**.
+
+#### Headers:
+
+| Name | Type | Required | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| Content-Type | string | Yes | application/json |
+| Authorization | string | Yes | token for authentication (JWS) |
+
+#### Body parameters
+```json
+{
+  "studio_id": "string",
+  "rating": 4,
+  "comment": "string"
+}
+```
+
+#### 201 Created
+```json
+{
+  "studio_id": "string",
+  "user_id": "string",
+  "rating": 4,
+  "comment": "string",
+  "creation_date_time": "2025-05-04T16:05:00Z"
+}
+```
+
+#### Possible errors:
+
+| Code | Message | Description |
+| ------------- | ------------- | ------------- |
+| 400 | Invalid input | You're dumb |
+| 403 | Rating window expired | Appointment is older than 48 hours |
+| 409 | Already rated | User already rated this studio |
+| 404 | Studio not found | studio_id does not exist |
+| 401 | Unauthorized| Token is missing or invalid |
