@@ -450,3 +450,43 @@ Retrieve all ratings and comments left for a specific provider(barber/nail artis
 | 400 | Invalid input | You're dumb |
 | 404 | Provider not found | No provider exists with the given ID |
 ***
+
+### Get all ratings for a studio
+**GET** /api/ratings/studios/{studio_id}
+#### Headers:
+
+| Name | Type | Required | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| Content-Type | string | Yes | application/json |
+| Authorization | string | No | token for authentication (JWS) |
+
+#### Path parameters
+| Name | Type | Required | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| studio_id | string | Yes | id of the studio profile |
+
+#### 200 OK
+```json
+[
+  {
+    "userId": "string",
+    "rating": 5,
+    "comment": "string",
+    "createdAt": "2025-05-04T14:00:00Z"
+  },
+  {
+    "userId": "string",
+    "rating": 4,
+    "comment": "string",
+    "createdAt": "2025-05-03T16:45:00Z"
+  }
+]
+```
+
+#### Possible errors:
+
+| Code | Message | Description |
+| ------------- | ------------- | ------------- |
+| 400 | Invalid input | You're dumb |
+| 404 | Studio not found | No studio exists with the given ID |
+***
