@@ -2,7 +2,6 @@
 - UUID
 
 ### User extends BaseEntity
-- String username (not null, unique, min 6, max 30)
 - String password (not null, min 8, max 30)
 - String email (not null, unique)
 - String firstName (min 2, max 30)
