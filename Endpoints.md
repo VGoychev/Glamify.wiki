@@ -334,7 +334,7 @@ Allows a user to **submit a rating and comment for a provider(barber/nails artis
 ```json
 {
   "provider_id": "string",
-  "rating": int,
+  "rating": 5,
   "comment": "string"
 }
 ```
@@ -344,7 +344,7 @@ Allows a user to **submit a rating and comment for a provider(barber/nails artis
 {
   "provider_id": "string",
   "user_id": "string",
-  "rating": int,
+  "rating": 5,
   "comment": "string",
   "creation_date_time": "2025-05-04T16:00:00Z"
 }
