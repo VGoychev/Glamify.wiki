@@ -348,6 +348,7 @@ Allows a user to **submit a rating and comment for a provider(barber/nails artis
   "comment": "string",
   "creation_date_time": "2025-05-04T16:00:00Z"
 }
+```
 
 #### Possible errors:
 
