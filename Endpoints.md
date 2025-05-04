@@ -42,11 +42,8 @@
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
 | 400 | Invalid input | You're dumb |
-| ------------- | ------------- | ------------- |
 | 409 | Username or email already exists | Not unique |
-| ------------- | ------------- | ------------- |
 | 422 | Weak Password | Password must be 8–30 characters |
-| ------------- | ------------- | ------------- |
 | 500 | Server Error | Bad things happen sometimes |
 ***
 
