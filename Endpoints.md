@@ -1,5 +1,5 @@
 ## User
-### Register a user
+### Register a User (Client)
 **POST** /api/users/register
 #### Headers:
 
@@ -10,13 +10,11 @@
 #### Body parameters
 ```json
 {
-  "username": "string",
-  "password": "string",
   "email": "string",
+  "password": "string",
   "firstName": "string",
   "lastName": "string",
   "phone": "string" // +35900112233445 example phone?
-  // userType, languagesSupport, and socialMedia are optional
 }
 ```
 
@@ -24,12 +22,11 @@
 ```json
 {
   "id": "string",
-  "username": "string",
   "email": "string",
   "firstName": "string",
   "lastName": "string",
   "phone": "string",
-  "userType": ["client"], // by default userType is client, if userType is business_owner or barber user needs studio_id
+  "userType": ["client"]
   "languagesSupport": [],
   "socialMedia": {},
   "isActive": false,
@@ -47,19 +44,18 @@
 | 500 | Server Error | Bad things happen sometimes |
 ***
 
-### Login a User
+### Login a User (Client)
 **POST** /api/users/login
 #### Headers:
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
 | Content-Type | string | Yes | application/json |
-| Authorization | string | Yes | token for authentication (JWS) |
 
 #### Body parameters
 ```json
 {
-  "username": "string",    // or email
+  "email": "string",
   "password": "string"
 }
 ```
@@ -67,10 +63,9 @@
 #### 200 OK
 ```json
 {
-  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...", // for authorisation ?
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
   "user": {
     "id": "string",
-    "username": "string",
     "email": "string",
     "userType": ["client"],
     "isActive": true,
@@ -315,7 +310,7 @@
 | 400 | Invalid input | You're dumb |
 
 ## Ratings & Reviews
-### Rate a Provider
+### Rate a Service Provider
 **POST** /api/ratings/providers
 #### Description:
 
@@ -334,7 +329,7 @@ Allows a user to **submit a rating and comment for a provider(barber/nails artis
 ```json
 {
   "provider_id": "string",
-  "rating": 5,
+  "rating": 5.0,
   "comment": "string"
 }
 ```
@@ -344,7 +339,7 @@ Allows a user to **submit a rating and comment for a provider(barber/nails artis
 {
   "provider_id": "string",
   "user_id": "string",
-  "rating": 5,
+  "rating": 5.0,
   "comment": "string",
   "creation_date_time": "2025-05-04T16:00:00Z"
 }
@@ -380,7 +375,7 @@ Allows a user to **submit a rating and comment** for a studio they've visited.
 ```json
 {
   "studio_id": "string",
-  "rating": 4,
+  "rating": 4.0,
   "comment": "string"
 }
 ```
@@ -390,7 +385,7 @@ Allows a user to **submit a rating and comment** for a studio they've visited.
 {
   "studio_id": "string",
   "user_id": "string",
-  "rating": 4,
+  "rating": 4.0,
   "comment": "string",
   "creation_date_time": "2025-05-04T16:05:00Z"
 }
@@ -407,7 +402,7 @@ Allows a user to **submit a rating and comment** for a studio they've visited.
 | 401 | Unauthorized| Token is missing or invalid |
 ***
 
-### Get all ratings for a provider
+### Get all ratings for a service provider
 **GET** /api/ratings/providers/{provider_id}
 
 Retrieve all ratings and comments left for a specific provider(barber/nail artist/etc.).
@@ -430,13 +425,13 @@ Retrieve all ratings and comments left for a specific provider(barber/nail artis
 [
   {
     "user_id": "string",
-    "rating": 5,
+    "rating": 5.0,
     "comment": "string",
     "creation_date_time": "2025-05-04T12:00:00Z"
   },
   {
     "user_id": "string",
-    "rating": 4,
+    "rating": 4.0,
     "comment": "string",
     "creation_date_time": "2025-05-03T17:30:00Z"
   }
@@ -470,13 +465,13 @@ Retrieve all ratings and comments left for a specific provider(barber/nail artis
 [
   {
     "userId": "string",
-    "rating": 5,
+    "rating": 5.0,
     "comment": "string",
     "createdAt": "2025-05-04T14:00:00Z"
   },
   {
     "userId": "string",
-    "rating": 4,
+    "rating": 4.0,
     "comment": "string",
     "createdAt": "2025-05-03T16:45:00Z"
   }
