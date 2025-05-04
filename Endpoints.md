@@ -47,6 +47,47 @@
 | 500 | Server Error | Bad things happen sometimes |
 ***
 
+### Login a User
+**POST** /api/users/login
+#### Headers:
+
+| Name | Type | Required | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| Content-Type | string | Yes | application/json
+
+#### Body parameters
+```json
+{
+  "username": "string",    // or email
+  "password": "string"
+}
+```
+
+#### 200 OK
+```json
+{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...", // for authorisation ?
+  "user": {
+    "id": "string",
+    "username": "string",
+    "email": "string",
+    "userType": ["client"],
+    "isActive": true,
+    "lastLoginDateTime": "2025-05-04T14:40:00Z"
+  }
+}
+```
+
+#### Passible Errors:
+
+| Code | Message | Description |
+| ------------- | ------------- | ------------- |
+| 400 | Invalid input | You're dumb |
+| 401 | Unauthorised | Invalid credentials |
+| 500 | Server Error | Bad things happen sometimes |
+***
+
+
 ## Studio
 ### Get All studios (with filters)
 **GET** /api/studios
