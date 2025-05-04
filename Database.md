@@ -79,7 +79,7 @@
 ### StudioRating extends BaseEntity
 - Studio(ManyToOne) (not null)
 - User(ManyToOne) (not null)
-- Rating(1-5) (not null)
+- double rating(1.0-5.0) (not null)
 - String comment
 - LocalDateTime creationDateTime
 ##### Users can rate once up to 48 hours after appointment
@@ -87,7 +87,7 @@
 ### BarberRating(only for users with userType == BARBER) extends BaseEntity
 - User(ManyToOne) (not null)
 - User(ManyToOne) (not null)
-- int rating(1-5) (not null)
+- double rating(1.0-5.0) (not null)
 - String comment
 - LocalDateTime creationDateTime
 
@@ -100,4 +100,4 @@
 ### PictureType
 - USER_PROFILE_PICTURE
 - STUDIO_PROFILE_PICTURE
-- GALERY_PICTURE
+- GALLERY_PICTURE
