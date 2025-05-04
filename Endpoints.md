@@ -1,5 +1,54 @@
 ## User
+### Register a user
+**POST** /api/users/register
+#### Headers:
 
+| Name | Type | Required | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| Content-Type | string | Yes | application/json
+
+#### Body parameters
+```json
+{
+  "username": "string",
+  "password": "string",
+  "email": "string",
+  "firstName": "string",
+  "lastName": "string",
+  "phone": "string" // +35900112233445 example phone?
+  // userType, languagesSupport, and socialMedia are optional
+}
+```
+
+#### 201 Created
+```json
+{
+  "id": "string",
+  "username": "string",
+  "email": "string",
+  "firstName": "string",
+  "lastName": "string",
+  "phone": "string",
+  "userType": ["client"], // by default userType is client, if userType is business_owner or barber user needs studio_id
+  "languagesSupport": [],
+  "socialMedia": {},
+  "isActive": false,
+  "registerDateTime": "2025-05-04T14:32:00Z"
+}
+```
+
+#### Possible Errors:
+
+| Code | Message | Description |
+| ------------- | ------------- | ------------- |
+| 400 | Invalid input | You're dumb |
+| ------------- | ------------- | ------------- |
+| 409 | Username or email already exists | Not unique |
+| ------------- | ------------- | ------------- |
+| 422 | Weak Password | Password must be 8–30 characters |
+| ------------- | ------------- | ------------- |
+| 500 | Server Error | Bad things happen sometimes |
+***
 
 ## Studio
 ### Get All studios (with filters)
