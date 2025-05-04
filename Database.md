@@ -82,7 +82,7 @@
 - User(ManyToOne) (not null)
 - Rating(1-5) (not null)
 - String comment
-- LocalDateTime dateOfCreation
+- LocalDateTime creationDateTime
 ##### Users can rate once up to 48 hours after appointment
 
 ### BarberRating(only for users with userType == BARBER) extends BaseEntity
@@ -90,7 +90,7 @@
 - User(ManyToOne) (not null)
 - int rating(1-5) (not null)
 - String comment
-- LocalDateTime dateOfCreation
+- LocalDateTime creationDateTime
 
 ### Pictures extends BaseEntity
 - PictureType (not null)
