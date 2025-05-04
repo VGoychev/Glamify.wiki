@@ -53,7 +53,8 @@
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| Content-Type | string | Yes | application/json
+| Content-Type | string | Yes | application/json |
+| Authorisation | string | Yes | token for authorisation (JWS) |
 
 #### Body parameters
 ```json
