@@ -88,6 +88,7 @@
 ***
 
 
+
 ## Studio
 ### Get All studios (with filters)
 **GET** /api/studios
