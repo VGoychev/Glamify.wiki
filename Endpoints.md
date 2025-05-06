@@ -86,7 +86,7 @@
   "languagesSupport": ["English", "Bulgarian"],
   "socialMedia": {
     "facebook": "string",
-    "twitter": "string"
+    "instagram": "string"
   },
   "isActive": false,
   "isDeleted": false,
