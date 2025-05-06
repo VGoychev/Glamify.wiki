@@ -157,12 +157,6 @@
 | 400 | Invalid input | You're dumb |
 
 ## Service
-Here is the **GitHub-style documentation** for **Get All Services**:
-
----
-
-## Service
-
 ### Get All Services
 **GET**  /api/services
 #### Headers:
