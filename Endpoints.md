@@ -8,13 +8,6 @@
 | Authorization | string | Yes      | Bearer access token |
 | Content-Type  | string | Yes      | application/json    |
 
-#### Query parameters (optional)
-
-| Name     | Type    | Required | Description                                        |
-| -------- | ------- | -------- | -------------------------------------------------- |
-| userType | string  | No       | Filter users by their type (e.g., client, barber). |
-| isActive | boolean | No       | Filter users by their active status.               |
-
 #### 200 OK
 ```json
 [
