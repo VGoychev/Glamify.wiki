@@ -359,7 +359,7 @@
 | 500  | Server error    | Bad things happen sometimes |
 ***
 
-### Get all services by studio
+### Get all services for a studio
 **GET** /api/studios/{studio_id}/services
 #### Headers:
 
