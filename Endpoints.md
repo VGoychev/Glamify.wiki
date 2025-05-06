@@ -72,7 +72,7 @@
 
 | Name   | Type   | Required | Description                       |
 | ------ | ------ | -------- | --------------------------------- |
-| userId | string | Yes      | The unique identifier of the user |
+| user_id | string | Yes      | The UUID of the user |
 
 #### 200 OK
 ```json
