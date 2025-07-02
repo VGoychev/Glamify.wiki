@@ -1,3 +1,86 @@
+## Register a User (Client)
+**POST** /api/users/register
+#### Headers:
+
+| Name | Type | Required | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| Content-Type | string | Yes | application/json
+
+#### Body parameters
+```json
+{
+  "email": "string",
+  "password": "string",
+  "firstName": "string",
+  "lastName": "string",
+  "phone": "string"
+}
+```
+
+#### 201 Created
+```json
+{
+  "id": "string",
+  "email": "string",
+  "firstName": "string",
+  "lastName": "string",
+  "phone": "string",
+  "userType": ["client"]
+  "languagesSupport": [],
+  "socialMedia": {},
+  "isActive": false,
+  "registerDateTime": "2025-05-04T14:32:00Z"
+}
+```
+
+#### Possible Errors:
+
+| Code | Message | Description |
+| ------------- | ------------- | ------------- |
+| 400 | Invalid input | You're dumb |
+| 409 | Username or email already exists | Not unique |
+| 422 | Weak Password | Password must be 8–30 characters |
+| 500 | Server Error | Bad things happen sometimes |
+***
+
+## Login a User (Client)
+**POST** /api/users/login
+#### Headers:
+
+| Name | Type | Required | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| Content-Type | string | Yes | application/json |
+
+#### Body parameters
+```json
+{
+  "email": "string",
+  "password": "string"
+}
+```
+
+#### 200 OK
+```json
+{
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
+  "user": {
+    "id": "string",
+    "email": "string",
+    "userType": ["client"],
+    "isActive": true,
+    "lastLoginDateTime": "2025-05-04T14:40:00Z"
+  }
+}
+```
+
+#### Passible Errors:
+
+| Code | Message | Description |
+| ------------- | ------------- | ------------- |
+| 400 | Invalid input | You're dumb |
+| 401 | Unauthorised | Invalid credentials |
+| 500 | Server Error | Bad things happen sometimes |
+
 ## Get all users
 **GET** /api/users
 #### Headers:
