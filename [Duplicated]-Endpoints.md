@@ -8,7 +8,11 @@
 ![DELETE](https://img.shields.io/badge/DELETE-red)  Delete resource  
 
 ### Appointment
-![POST](https://img.shields.io/badge/POST-orange)  _/api/appointment_  
+![GET](https://img.shields.io/badge/GET-brightgreen)  **[Missing]** **Get all appointments for user:**  
+![GET](https://img.shields.io/badge/GET-brightgreen)  **[Missing]** **Get all appointments for a studio:**  
+![POST](https://img.shields.io/badge/POST-orange)  **Create an appointment:**  _/api/appointment_  
+![PUT](https://img.shields.io/badge/PUT-blue)  **[Missing]** **Update an appointment:**  
+![DELETE](https://img.shields.io/badge/DELETE-red)  **[Missing]** **Delete an appointment:**  
 
 ### Image
 ![GET](https://img.shields.io/badge/GET-brightgreen)  _/api/pictures/{studioId}_  
