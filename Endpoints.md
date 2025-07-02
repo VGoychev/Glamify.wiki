@@ -8,7 +8,7 @@
 | Authorization | string | Yes      | Bearer access token |
 | Content-Type  | string | Yes      | application/json    |
 
-#### 200 OK
+**200 OK**  
 ```json
 [
   {
@@ -42,7 +42,7 @@
 ]
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
