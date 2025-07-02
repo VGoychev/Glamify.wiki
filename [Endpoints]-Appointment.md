@@ -1,4 +1,4 @@
-### Create an appointment
+## Create an appointment
 **POST** /api/appointment
 #### Headers:
 
