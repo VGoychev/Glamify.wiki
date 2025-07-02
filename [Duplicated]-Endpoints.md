@@ -10,7 +10,7 @@
 ### Appointment
 ![GET](https://img.shields.io/badge/GET-brightgreen)  **[Missing]** **Get all appointments for user:**  
 ![GET](https://img.shields.io/badge/GET-brightgreen)  **[Missing]** **Get all appointments for a studio:**  
-![POST](https://img.shields.io/badge/POST-orange)  **Create an appointment:**  _/api/appointment_  
+![POST](https://img.shields.io/badge/POST-orange)  **[Create an appointment](https://github.com/VGoychev/Glamify/wiki/%5BEndpoints%5D-Appointment#create-an-appointment):**  _/api/appointments_  
 ![PUT](https://img.shields.io/badge/PUT-blue)  **[Missing]** **Update an appointment:**  
 ![DELETE](https://img.shields.io/badge/DELETE-red)  **[Missing]** **Delete an appointment:**  
 
