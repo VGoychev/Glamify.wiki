@@ -49,7 +49,7 @@
 ![DELETE](https://img.shields.io/badge/DELETE-red)  **[Missing]** **Remove a service provider from a studio:**  
 
 ### User
-![GET](https://img.shields.io/badge/GET-brightgreen)  **Get user by id:**  _/api/users/{user_id}_
+![GET](https://img.shields.io/badge/GET-brightgreen)  **Get user by id:**  _/api/users/{user_id}_  
 ![POST](https://img.shields.io/badge/POST-orange)  **Register an user:**  _/api/users/register_  
 ![POST](https://img.shields.io/badge/POST-orange)  **User login:**  _/api/users/login_  
 ![PUT](https://img.shields.io/badge/PUT-blue)  **[Missing]** **Update user:**  
