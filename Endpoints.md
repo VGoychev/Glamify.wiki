@@ -1,7 +1,7 @@
 ## User
 ### Get all users
-**GET** /api/users
-#### Headers:
+**GET** /api/users 
+**Headers:** 
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
