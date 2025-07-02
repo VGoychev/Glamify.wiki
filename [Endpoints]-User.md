@@ -1,4 +1,4 @@
-### Get all users
+## Get all users
 **GET** /api/users
 #### Headers:
 
@@ -51,7 +51,7 @@
 ***
 
 
-### Get a User by ID
+## Get a User by ID
 **GET** /api/users/{user_id}
 #### Headers:
 
@@ -97,7 +97,7 @@
 | 500  | Server Error    | Bad things happen sometimes |
 ***
 
-### Get all users for a Studio
+## Get all users for a Studio
 **GET** /api/studios/{studio_id}/users
 #### Headers:
 
