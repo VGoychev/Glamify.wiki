@@ -29,12 +29,25 @@
 
 ### Report
 ![GET](https://img.shields.io/badge/GET-brightgreen)  **[Missing]** Get all reports  
+![GET](https://img.shields.io/badge/GET-brightgreen)  **[Missing]** Get report by id  
 ![POST](https://img.shields.io/badge/POST-orange)  **[Missing]** Report an issue  
-![PATCH](https://img.shields.io/badge/PATCH-yellow)  **[Missing]** Update issue status  
+![PATCH](https://img.shields.io/badge/PATCH-yellow)  **[Missing]** Update issue status by id  
 
 ### Service
+![GET](https://img.shields.io/badge/GET-brightgreen)  **Get all services for a studio:**  _/api/studios/{studio_id}/services_  
+![POST](https://img.shields.io/badge/POST-orange)  **Add a service for a studio:**  _/api/studios/{studio_id}/services_  
+![PUT](https://img.shields.io/badge/PUT-blue)  **Update service by id:**  _/api/services/{service_id}_  
+![DELETE](https://img.shields.io/badge/DELETE-red)  **Delete a service:**  _/api/services/{service_id}_  
 
 ### Studio
-
+![GET](https://img.shields.io/badge/GET-brightgreen)  **Get all studios:**  _/api/studios_  
+![GET](https://img.shields.io/badge/GET-brightgreen)  **Get studio profile/information:**  _/api/studios/{studioId}_  
+![GET](https://img.shields.io/badge/GET-brightgreen)  **Get all studio service providers:**  _/api/studios/{studioId}/service-providers_  
+![POST](https://img.shields.io/badge/POST-orange)  **[Missing]** **Create a studio:**  _/api/studios_  
+![POST](https://img.shields.io/badge/POST-orange)  **[Missing]** **Add service provider to a studio:**  _/api/studios/{studioId}/service-providers_  
+![PUT](https://img.shields.io/badge/PUT-blue)  **[Missing]** **Update a studio:**  _/api/studios/{studioId}_  
+![PUT](https://img.shields.io/badge/PUT-blue)  **[Missing]** **Update service provider for a studio:**  
+![DELETE](https://img.shields.io/badge/DELETE-red)  **[Missing]** **Delete a studio:**  _/api/studios/{studioId}_  
+![DELETE](https://img.shields.io/badge/DELETE-red)  **[Missing]** **Remove a service provider from a studio:**  
 
 ### User
