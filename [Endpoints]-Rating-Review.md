@@ -1,4 +1,4 @@
-### Rate a Service Provider
+## Rate a Service Provider
 **POST** /api/ratings/providers
 #### Description:
 
@@ -44,7 +44,7 @@ Allows a user to **submit a rating and comment for a provider(barber/nails artis
 | 401 | Unauthorized| Token is missing or invalid |
 ***
 
-### Rate a Studio
+## Rate a Studio
 **POST** /api/ratings/studios
 #### Description:
 
@@ -90,7 +90,7 @@ Allows a user to **submit a rating and comment** for a studio they've visited.
 | 401 | Unauthorized| Token is missing or invalid |
 ***
 
-### Get all ratings for a service provider
+## Get all ratings for a service provider
 **GET** /api/ratings/providers/{provider_id}
 
 Retrieve all ratings and comments left for a specific provider(barber/nail artist/etc.).
@@ -134,7 +134,7 @@ Retrieve all ratings and comments left for a specific provider(barber/nail artis
 | 404 | Provider not found | No provider exists with the given ID |
 ***
 
-### Get all ratings for a studio
+## Get all ratings for a studio
 **GET** /api/ratings/studios/{studio_id}
 #### Headers:
 
