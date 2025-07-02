@@ -1,4 +1,4 @@
-### Add pictures for studio
+## Add pictures for studio
 **POST** /api/pictures/{studioId}
 #### Headers:
 
@@ -36,7 +36,7 @@
 
 ***
 
-### Add profile picture
+## Add profile picture
 **POST** /api/pictures/profile
 #### Headers:
 
@@ -74,7 +74,7 @@
 
 ***
 
-### Get pictures for studio
+## Get pictures for studio
 **GET** /api/pictures/{studioId}
 #### Headers:
 
