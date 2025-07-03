@@ -8,20 +8,20 @@
 ![DELETE](https://img.shields.io/badge/DELETE-red)  Delete resource  
 
 ### Appointment
-![GET](https://img.shields.io/badge/GET-brightgreen)  **[Missing]** **Get all appointments for user:**  
+![GET](https://img.shields.io/badge/GET-brightgreen)  **[Missing]** **Get all appointments for a user:**  
 ![GET](https://img.shields.io/badge/GET-brightgreen)  **[Missing]** **Get all appointments for a studio:**  
 ![POST](https://img.shields.io/badge/POST-orange)  **[Create an appointment](https://github.com/VGoychev/Glamify/wiki/%5BEndpoints%5D-Appointment#create-an-appointment):**  _/api/appointments_  
 ![PUT](https://img.shields.io/badge/PUT-blue)  **[Missing]** **Update an appointment:**  
 ![DELETE](https://img.shields.io/badge/DELETE-red)  **[Missing]** **Delete an appointment:**  
 
 ### Image
-![GET](https://img.shields.io/badge/GET-brightgreen)  _/api/pictures/{studioId}_  
-![POST](https://img.shields.io/badge/POST-orange) _/api/pictures/{studioId}_  
-![POST](https://img.shields.io/badge/POST-orange) _/api/pictures/profile_  
-![PUT](https://img.shields.io/badge/PUT-blue)  **[Missing]** Replace resource  Update studio piture  
-![PUT](https://img.shields.io/badge/PUT-blue)  **[Missing]** Replace resource  Update profile picture  
-![DELETE](https://img.shields.io/badge/DELETE-red)  **[Missing]** Delete studio picture  
-![DELETE](https://img.shields.io/badge/DELETE-red)  **[Missing]** Delete profile picture  
+![GET](https://img.shields.io/badge/GET-brightgreen)  **Get all images for a studio:** _/api/pictures/{studioId}_  
+![POST](https://img.shields.io/badge/POST-orange) **Add single or list of images for a studio:** _/api/pictures/{studioId}_  
+![POST](https://img.shields.io/badge/POST-orange) **Add profile picture:** _/api/pictures/profile_  
+![PUT](https://img.shields.io/badge/PUT-blue)  **[Missing]** **Update studio piture:**  
+![PUT](https://img.shields.io/badge/PUT-blue)  **[Missing]** **Update profile picture:**  
+![DELETE](https://img.shields.io/badge/DELETE-red)  **[Missing]** **Delete single or list of studio picture:**  
+![DELETE](https://img.shields.io/badge/DELETE-red)  **[Missing]** **Delete profile picture:**  
 
 ### Rating/Review
 ![GET](https://img.shields.io/badge/GET-brightgreen)  _/api/ratings/providers/{provider_id}_  
