@@ -1,6 +1,7 @@
 ## User
 ### Get all users
-**GET** /api/users 
+![GET](https://img.shields.io/badge/GET-brightgreen)  /api/users  
+
 **Headers:** 
 
 | Name | Type | Required | Description |
@@ -53,8 +54,9 @@
 
 
 ### Get a User by ID
-**GET** /api/users/{user_id}
-#### Headers:
+![GET](https://img.shields.io/badge/GET-brightgreen)  /api/users/{user_id}  
+
+**Headers:**  
 
 | Name          | Type   | Required | Description         |
 | ------------- | ------ | -------- | ------------------- |
@@ -67,7 +69,7 @@
 | ------ | ------ | -------- | --------------------------------- |
 | user_id | string | Yes      | The UUID of the user |
 
-#### 200 OK
+**200 OK**  
 ```json
 {
   "id": "string",
@@ -88,7 +90,7 @@
 }
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -99,8 +101,9 @@
 ***
 
 ### Get all users for a Studio
-**GET** /api/studios/{studio_id}/users
-#### Headers:
+![GET](https://img.shields.io/badge/GET-brightgreen)  /api/studios/{studio_id}/users  
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -113,7 +116,7 @@
 | -------- | ------ | -------- | ------------------ |
 | studioId | string | Yes      | UUID of the studio |
 
-#### 200 OK
+**200 OK**  
 ```json
 [
   {
@@ -139,7 +142,7 @@
 ]
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -150,7 +153,7 @@
 ***
 
 ### Get All Service Providers for a Studio
-**GET** /api/studios/{studioId}/users/service-providers
+![GET](https://img.shields.io/badge/GET-brightgreen)  /api/studios/{studioId}/users/service-providers
 #### Description:
 This endpoint **fetches a list of all service providers** (e.g., barbers, stylists, etc.) **working at a particular studio**. It returns basic information for each service provider, such as their ID, name, and role.
 
@@ -160,14 +163,14 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 | -------- | ------ | -------- | ------------------------------------ |
 | studio_id | string | Yes      | UUID of the studio. |
 
-#### Headers:
+**Headers:**  
 
 | Name          | Type   | Required | Description         |
 | ------------- | ------ | -------- | ------------------- |
 | Authorization | string | Yes      | Bearer access token |
 | Content-Type  | string | Yes      | application/json    |
 
-#### 200 OK
+**200 OK**  
 ```json
 [
   {
@@ -200,7 +203,7 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 ]
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -211,8 +214,9 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 ***
 
 ### Register a User (Client)
-**POST** /api/users/register
-#### Headers:
+![POST](https://img.shields.io/badge/POST-orange)  /api/users/register  
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -245,7 +249,7 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 }
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -256,8 +260,9 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 ***
 
 ### Login a User (Client)
-**POST** /api/users/login
-#### Headers:
+![POST](https://img.shields.io/badge/POST-orange)  /api/users/login 
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -271,7 +276,7 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 }
 ```
 
-#### 200 OK
+**200 OK**  
 ```json
 {
   "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
@@ -295,8 +300,9 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 
 ## Studio
 ### Get All studios (with filters)
-**GET** /api/studios
-#### Headers:
+![GET](https://img.shields.io/badge/GET-brightgreen)  /api/studios  
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -324,7 +330,7 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 }
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -332,8 +338,9 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 ***
 
 ### Get studio information
-**GET** /api/studios/{studioId}
-#### Headers:
+![GET](https://img.shields.io/badge/GET-brightgreen)  /api/studios/{studioId} 
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -361,7 +368,7 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 }
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -369,8 +376,9 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 
 ## Service
 ### Get All Services
-**GET**  /api/services
-#### Headers:
+![GET](https://img.shields.io/badge/GET-brightgreen)  /api/services 
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -385,7 +393,7 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 | minPrice | number | No       | Filter services by min price |
 | maxPrice | number | No       | Filter services by max price |
 
-#### 200 OK:
+**200 OK**  
 ```json
 [
   {
@@ -405,7 +413,7 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 ]
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -414,8 +422,9 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 ***
 
 ### Get all services for a studio
-**GET** /api/studios/{studio_id}/services
-#### Headers:
+![GET](https://img.shields.io/badge/GET-brightgreen)  /api/studios/{studio_id}/services 
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -427,7 +436,7 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 | ------------- | ------------- | ------------- | ------------- |
 | studio_id | string | Yes | UUID of the studio profile
 
-#### 200 OK
+**200 OK**  
 ```json
 [
   {
@@ -445,7 +454,7 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 ]
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -454,8 +463,9 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 ***
 
 ### Add a new Service to a Studio
-**POST** /api/studios/{studio_id}/services
-#### Headers:
+![POST](https://img.shields.io/badge/POST-orange)  /api/studios/{studio_id}/services  
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -486,7 +496,7 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
   "studio_id": "string"
 }
 ```
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -495,8 +505,9 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 ***
 
 ### Update Service
-**PUT** /api/services/{service_id}
-#### Headers:
+![PUT](https://img.shields.io/badge/PUT-blue)  /api/services/{service_id}  
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -517,7 +528,7 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 }
 ```
 
-#### 200 OK
+**200 OK**  
 ```json
 {
   "id": "string",
@@ -528,7 +539,7 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 }
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -537,8 +548,9 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 ***
 
 ### Delete a Service
-**DELETE** /api/services/{service_id}
-#### Headers:
+![DELETE](https://img.shields.io/badge/DELETE-red)  /api/services/{service_id} 
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -553,7 +565,7 @@ This endpoint **fetches a list of all service providers** (e.g., barbers, stylis
 #### 204 No Content:
 Service successfully deleted (soft or hard delete based on implementation).
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -562,8 +574,9 @@ Service successfully deleted (soft or hard delete based on implementation).
 
 ## Appointment
 ### Create an appointment
-**POST** /api/appointment
-#### Headers:
+![POST](https://img.shields.io/badge/POST-orange)  /api/appointment   
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -591,7 +604,7 @@ Service successfully deleted (soft or hard delete based on implementation).
 }
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -599,8 +612,9 @@ Service successfully deleted (soft or hard delete based on implementation).
 
 ## Picture
 ### Add pictures for studio
-**POST** /api/pictures/{studioId}
-#### Headers:
+![POST](https://img.shields.io/badge/POST-orange)  /api/pictures/{studioId}   
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -628,7 +642,7 @@ Service successfully deleted (soft or hard delete based on implementation).
 }
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -637,8 +651,9 @@ Service successfully deleted (soft or hard delete based on implementation).
 ***
 
 ### Add profile picture
-**POST** /api/pictures/profile
-#### Headers:
+![POST](https://img.shields.io/badge/POST-orange)  /api/pictures/profile  
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -666,7 +681,7 @@ Service successfully deleted (soft or hard delete based on implementation).
 }
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -675,8 +690,9 @@ Service successfully deleted (soft or hard delete based on implementation).
 ***
 
 ### Get pictures for studio
-**GET** /api/pictures/{studioId}
-#### Headers:
+![GET](https://img.shields.io/badge/GET-brightgreen)  /api/pictures/{studioId}  
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -704,7 +720,7 @@ Service successfully deleted (soft or hard delete based on implementation).
 }
 ```
 
-#### Possible Errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -712,14 +728,14 @@ Service successfully deleted (soft or hard delete based on implementation).
 
 ## Ratings & Reviews
 ### Rate a Service Provider
-**POST** /api/ratings/providers
+![POST](https://img.shields.io/badge/POST-orange)  /api/ratings/providers
 #### Description:
 
 Allows a user to **submit a rating and comment for a provider(barber/nails artist/etc.)** they had an appointment with.
 
 - Only users who had an appointment with the provider **within the last 48 hours** can submit a rating.
 
-#### Headers:
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -746,7 +762,7 @@ Allows a user to **submit a rating and comment for a provider(barber/nails artis
 }
 ```
 
-#### Possible errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -758,14 +774,14 @@ Allows a user to **submit a rating and comment for a provider(barber/nails artis
 ***
 
 ### Rate a Studio
-**POST** /api/ratings/studios
+![POST](https://img.shields.io/badge/POST-orange)  /api/ratings/studios
 #### Description:
 
 Allows a user to **submit a rating and comment** for a studio they've visited.
 
 - The user must have had an appointment at the studio **within the last 48 hours**.
 
-#### Headers:
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -792,7 +808,7 @@ Allows a user to **submit a rating and comment** for a studio they've visited.
 }
 ```
 
-#### Possible errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -804,11 +820,11 @@ Allows a user to **submit a rating and comment** for a studio they've visited.
 ***
 
 ### Get all ratings for a service provider
-**GET** /api/ratings/providers/{provider_id}
+![GET](https://img.shields.io/badge/GET-brightgreen)  /api/ratings/providers/{provider_id}
 
 Retrieve all ratings and comments left for a specific provider(barber/nail artist/etc.).
 
-#### Headers:
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -821,7 +837,7 @@ Retrieve all ratings and comments left for a specific provider(barber/nail artis
 | ------------- | ------------- | ------------- | ------------- |
 | provider_id | string | Yes | id of the provider profile |
 
-#### 200 OK
+**200 OK**  
 ```json
 [
   {
@@ -839,7 +855,7 @@ Retrieve all ratings and comments left for a specific provider(barber/nail artis
 ]
 ```
 
-#### Possible errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
@@ -848,8 +864,9 @@ Retrieve all ratings and comments left for a specific provider(barber/nail artis
 ***
 
 ### Get all ratings for a studio
-**GET** /api/ratings/studios/{studio_id}
-#### Headers:
+![GET](https://img.shields.io/badge/GET-brightgreen)  /api/ratings/studios/{studio_id}  
+
+**Headers:**  
 
 | Name | Type | Required | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -861,7 +878,7 @@ Retrieve all ratings and comments left for a specific provider(barber/nail artis
 | ------------- | ------------- | ------------- | ------------- |
 | studio_id | string | Yes | id of the studio profile |
 
-#### 200 OK
+**200 OK**  
 ```json
 [
   {
@@ -879,7 +896,7 @@ Retrieve all ratings and comments left for a specific provider(barber/nail artis
 ]
 ```
 
-#### Possible errors:
+**Possible Errors:**  
 
 | Code | Message | Description |
 | ------------- | ------------- | ------------- |
