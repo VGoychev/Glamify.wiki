@@ -58,3 +58,6 @@
 ![POST](https://img.shields.io/badge/POST-orange)  **User login:**  _/api/users/login_  
 ![PUT](https://img.shields.io/badge/PUT-blue)  **[Missing]** **Update user:**  
 ![DELETE](https://img.shields.io/badge/DELETE-red)  **[Missing]** **Delete user:**  
+
+### Payments
+TBD  
